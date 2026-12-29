@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /*
+   * Google Fonts CSS variables.
+   * Loaded via Google Fonts API <link> in src/app/layout.tsx:
+   * - Display: Cormorant Garamond
+   * - Body: Be Vietnam Pro
+   */
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Be Vietnam Pro", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #faf6f0;
+    color: #2f2520;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: #faf6f0;
+    background-image:
+      radial-gradient(at 8% 0%, rgba(242, 213, 217, 0.36) 0px, transparent 48%),
+      radial-gradient(at 92% 6%, rgba(233, 222, 201, 0.55) 0px, transparent 45%),
+      radial-gradient(at 50% 100%, rgba(249, 234, 235, 0.32) 0px, transparent 52%);
+    background-attachment: fixed;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: rgba(231, 183, 190, 0.45);
+    color: #2f2520;
+  }
+}
+
+/* Subtle editorial paper grain overlay (pure CSS SVG data URI) */
+.editorial-surface {
+  position: relative;
+}
+
+.editorial-hairline {
+  border-color: rgba(215, 197, 172, 0.65);
+}
+
+/* Slightly rounded buttons & action links */
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-btn bg-blush-600 px-5 py-2.5 text-sm font-medium text-beige-50 shadow-soft transition-colors duration-200 hover:bg-blush-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blush-400 focus-visible:ring-offset-2 focus-visible:ring-offset-beige-100;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-btn border border-beige-400/90 bg-beige-50/80 px-5 py-2.5 text-sm font-medium text-ink-800 backdrop-blur-sm transition-colors duration-200 hover:border-blush-300 hover:bg-blush-50 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blush-300 focus-visible:ring-offset-2 focus-visible:ring-offset-beige-100;
+}
+
+.action-link {
+  @apply inline-flex items-center gap-2 rounded-btn border border-beige-300 bg-beige-50/85 px-3.5 py-2 text-sm font-medium text-ink-800 transition-colors duration-200 hover:border-blush-300 hover:bg-blush-100/70 hover:text-blush-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blush-300;
+}

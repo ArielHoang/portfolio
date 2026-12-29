@@ -1,0 +1,655 @@
+{
+  "updatedAt": "2026-12-29",
+  "shared": {
+    "email": "htnlan211@gmail.com",
+    "phone": "(+84) 94 97 35 227",
+    "phoneHref": "tel:+84949735227",
+    "location": {
+      "en": "Ho Chi Minh City, Vietnam",
+      "vi": "TP. Hồ Chí Minh, Việt Nam"
+    },
+    "portraitPath": "/images/ngoc-lan-portrait.jpg",
+    "socials": [
+      {
+        "id": "linkedin",
+        "platform": "LinkedIn",
+        "handle": "@ngoclanhoang",
+        "url": "https://www.linkedin.com/in/your-handle",
+        "icon": "linkedin"
+      },
+      {
+        "id": "facebook",
+        "platform": "Facebook",
+        "handle": "Hoàng Thị Ngọc Lan",
+        "url": "https://www.facebook.com/your-handle",
+        "icon": "facebook"
+      },
+      {
+        "id": "instagram",
+        "platform": "Instagram",
+        "handle": "@ngoclan.marketing",
+        "url": "https://www.instagram.com/your-handle",
+        "icon": "instagram"
+      },
+      {
+        "id": "tiktok",
+        "platform": "TikTok",
+        "handle": "@3anhemsieumeo",
+        "url": "https://www.tiktok.com/@your-handle",
+        "icon": "tiktok"
+      },
+      {
+        "id": "zalo",
+        "platform": "Zalo / WhatsApp",
+        "handle": "(+84) 94 97 35 227",
+        "url": "https://zalo.me/0949735227",
+        "icon": "message"
+      }
+    ]
+  },
+  "locales": {
+    "en": {
+      "meta": {
+        "siteTitle": "Hoàng Thị Ngọc Lan — Digital Marketing & AI Growth Portfolio",
+        "siteDescription": "Digital marketer, paid ads strategist, and social media content creator growing brands with psychology-led storytelling and AI workflows.",
+        "brandMark": "Ngọc Lan",
+        "brandSub": "Digital Marketing × AI"
+      },
+      "nav": {
+        "about": "Overview",
+        "experience": "Experience",
+        "toolkit": "AI & Toolkit",
+        "faqs": "FAQs",
+        "contact": "Connect",
+        "cta": "Let's talk"
+      },
+      "hero": {
+        "eyebrow": "Digital Marketing · Growing with AI",
+        "greeting": "Portfolio 2026",
+        "name": "Hoàng Thị Ngọc Lan",
+        "role": "Digital Marketer, Paid Ads Strategist & Social Content Creator",
+        "subtitle": "I help brands turn audience insight into measurable revenue—combining 2+ years of marketing strategy, 1 year of team leadership, and modern AI workflows (ChatGPT & Gemini) across Facebook, Instagram, TikTok, and Shopee.",
+        "primaryCta": "Explore Experience",
+        "secondaryCta": "Contact Me",
+        "availability": "Open to Marketing & Growth roles",
+        "portraitAlt": "Portrait of Hoàng Thị Ngọc Lan",
+        "portraitCaption": "Strategy meets empathy",
+        "portraitSubcaption": "Biomedical Engineering → Psychology & AI-Driven Marketing",
+        "metrics": [
+          {
+            "value": "+181%",
+            "label": "Ad Revenue Growth",
+            "detail": "Q1/2026 vs Q1/2025 at Baresoul"
+          },
+          {
+            "value": "30M+",
+            "label": "VND Affiliate Revenue",
+            "detail": "Generated in 1.5 months from scratch"
+          },
+          {
+            "value": "+164%",
+            "label": "Leads & Conversions",
+            "detail": "Facebook & Instagram paid funnels"
+          },
+          {
+            "value": "+121%",
+            "label": "Launch Revenue",
+            "detail": "New product campaign in 2024"
+          }
+        ]
+      },
+      "experience": {
+        "eyebrow": "Career Journey",
+        "title": "Experience Timeline",
+        "subtitle": "Each role sharpened a distinct pillar of full-funnel growth—from hands-on content creation and affiliate scaling to paid media optimization and team leadership.",
+        "filters": {
+          "all": "All Roles",
+          "paid-strategy": "Paid Ads & Strategy",
+          "content-affiliate": "Content & Affiliate"
+        },
+        "responsibilitiesLabel": "What I did",
+        "achievementsLabel": "Key achievements",
+        "items": [
+          {
+            "id": "baresoul-digital-ad-2025",
+            "company": "Baresoul",
+            "role": "Digital Ad & Social Media Content Creator",
+            "period": "2025 – Present",
+            "category": "paid-strategy",
+            "badge": "Current",
+            "summary": "Leading multi-platform paid campaigns and weekly/monthly content planning with conversion-focused optimization and structured reporting.",
+            "responsibilities": [
+              "Set up advertising campaigns and weekly/monthly content plans across Facebook, Instagram, TikTok, and Shopee.",
+              "Built periodic performance reports (weekly, monthly, and campaign-level) tracking budget efficiency and proposing fresh creative and targeting approaches."
+            ],
+            "achievements": [
+              "Ad-attributed revenue jumped +61% in Q4/2025 and +181% in Q1/2026 compared to Q1/2025 by scaling budgets and optimizing conversion rate."
+            ],
+            "platforms": ["Facebook", "Instagram", "TikTok", "Shopee"]
+          },
+          {
+            "id": "3-anh-em-sieu-meo",
+            "company": "3 anh em siêu meo",
+            "role": "Content Creator & Affiliate Builder",
+            "period": "08/2025 – Present",
+            "category": "content-affiliate",
+            "badge": "Creator Channel",
+            "summary": "Built a pet-themed short-video channel from zero and monetized it rapidly through high-converting affiliate product storytelling.",
+            "responsibilities": [
+              "Launched and grew TikTok/Reels channels focused on cats from scratch, defining a cohesive voice tailored to pet owners.",
+              "Implemented Affiliate Marketing by selecting and linking high-converting cat accessories, food, and care essentials.",
+              "Produced regular short-form videos blending authentic product experiences with trending viewer interests."
+            ],
+            "achievements": [
+              "Passed 30M+ VND in Affiliate revenue after just 1.5 months of operation through content and conversion optimization."
+            ],
+            "platforms": ["TikTok", "Reels", "Affiliate"]
+          },
+          {
+            "id": "butoomac",
+            "company": "Butoomac",
+            "role": "Content Creator",
+            "period": "08/2024 – 11/2024",
+            "category": "content-affiliate",
+            "summary": "Crafted social posts, visuals, and trend-driven short videos for a Korean dining Fanpage to attract local diners and grow engagement.",
+            "responsibilities": [
+              "Created recurring copy and visual designs for the Butoomac Korean restaurant Fanpage.",
+              "Edited and assembled engaging video clips from existing footage to spotlight signature Korean dishes.",
+              "Monitored social trends to keep content timely, draw potential customers, and lift page interaction."
+            ],
+            "achievements": [
+              "Strengthened visual consistency and audience engagement for the restaurant's digital presence."
+            ],
+            "platforms": ["Facebook", "Video Editing", "Canva"]
+          },
+          {
+            "id": "baresoul-lead-2023",
+            "company": "Baresoul",
+            "role": "Marketing Lead",
+            "period": "10/2023 – 12/2024",
+            "category": "paid-strategy",
+            "summary": "Directed brand growth, product launches, retail training, and cross-channel marketing execution while leading the marketing team.",
+            "responsibilities": [
+              "Planned and configured recurring weekly/monthly ad campaigns and brand content calendars.",
+              "Drove traffic and brand awareness through seeding across Facebook, Instagram, TikTok, and Shopee.",
+              "Supported quarterly and monthly new product research and development.",
+              "Managed the marketing team and trained internal staff as well as retail chain partners on product knowledge."
+            ],
+            "achievements": [
+              "Early 2024 new product launch achieved +121% revenue growth.",
+              "Boosted engagement by +147% on Shopee and +163% on Fanpage."
+            ],
+            "platforms": ["Team Lead", "Product Launch", "Omnichannel"]
+          },
+          {
+            "id": "baresoul-exec-2022",
+            "company": "Baresoul",
+            "role": "Marketing Executive",
+            "period": "06/2022 – 09/2023",
+            "category": "paid-strategy",
+            "summary": "Executed full-funnel social, community, KOL/KOC, retail partner content, and paid media campaigns across beauty marketplaces.",
+            "responsibilities": [
+              "Authored recurring community posts inside targeted Facebook groups and managed Fanpage customer consultation.",
+              "Produced monthly commercial content for major retail partners (Hasaki, Watsons, Guardian).",
+              "Ran multi-platform seeding to drive traffic and awareness across Facebook, Instagram, TikTok, and Shopee.",
+              "Booked and coordinated KOLs/KOCs for product marketing campaigns.",
+              "Set up and executed paid advertising across Facebook, Instagram, TikTok, and Shopee."
+            ],
+            "achievements": [
+              "Increased customer inquiries and closed orders by +164% on Facebook and Instagram using closing scripts paired with paid ads."
+            ],
+            "platforms": ["Hasaki", "Watsons", "Guardian", "KOL/KOC"]
+          },
+          {
+            "id": "namaste-store",
+            "company": "Namaste Store",
+            "role": "Content Creator",
+            "period": "09/2017 – 08/2018",
+            "category": "content-affiliate",
+            "summary": "Combined customer empathy with organic social storytelling to support marketing campaigns and post-purchase care.",
+            "responsibilities": [
+              "Consulted and cared for customers across inquiries and post-purchase touchpoints.",
+              "Supported marketing campaign planning and after-sales initiatives.",
+              "Wrote engaging customer-facing content tailored to community interests."
+            ],
+            "achievements": [
+              "Grew organic social media followers by +150% within 1 month."
+            ],
+            "platforms": ["Organic Social", "Customer Care"]
+          },
+          {
+            "id": "petshop",
+            "company": "Petshop",
+            "role": "Sales Assistant",
+            "period": "09/2017 – 10/2018",
+            "category": "content-affiliate",
+            "summary": "Developed strong frontline intuition for buyer needs, consultative selling, and detail-oriented retail operations.",
+            "responsibilities": [
+              "Provided attentive in-store sales consultation and customer care.",
+              "Handled sales transactions accurately and flexibly while enforcing return policies."
+            ],
+            "achievements": [
+              "Built a customer-first foundation that continues to inform high-converting digital copy and ad funnels."
+            ],
+            "platforms": ["Retail Sales", "Customer Insight"]
+          }
+        ]
+      },
+      "toolkit": {
+        "eyebrow": "Capabilities & Background",
+        "title": "AI-Assisted Workflow & Foundations",
+        "subtitle": "Where analytical engineering training, ongoing psychology study, and everyday AI tools come together to build empathetic, high-performing marketing systems.",
+        "toolsLabel": "Skills & Daily Stack",
+        "educationLabel": "Education",
+        "activitiesLabel": "Social Activities",
+        "toolGroups": [
+          {
+            "id": "ai-content",
+            "title": "AI Content & Strategy",
+            "highlight": true,
+            "description": "Accelerating research, hooks, content pillars, ad copy testing, and audience angle iteration with AI copilots.",
+            "tools": ["ChatGPT", "Gemini", "Content Pillars", "Ad Copywriting"]
+          },
+          {
+            "id": "paid-ads",
+            "title": "Paid Advertising",
+            "description": "Full-funnel campaign setup, creative testing, budget scaling, and weekly/monthly ROI reporting.",
+            "tools": ["Facebook Ads", "Instagram Ads", "TikTok Ads", "Shopee Ads"]
+          },
+          {
+            "id": "design-editing",
+            "title": "Design & Short Video",
+            "description": "Turning trends and raw clips into scroll-stopping visuals and reels optimized for retention.",
+            "tools": ["Canva", "CapCut", "Reels / TikTok", "Content Briefs"]
+          },
+          {
+            "id": "project-mgmt",
+            "title": "Planning & Operations",
+            "description": "Keeping calendars, KOL trackers, performance dashboards, and team workflows crystal clear.",
+            "tools": ["Notion", "Google Sheets", "Google Docs", "Google Drive"]
+          }
+        ],
+        "education": [
+          {
+            "school": "University of Social Sciences and Humanities (USSH HCMC)",
+            "major": "B.A. in Psychology",
+            "period": "2025 – Present",
+            "note": "Deepening insight into consumer behavior, motivation, and persuasive communication."
+          },
+          {
+            "school": "Ho Chi Minh City University of Technology and Education (HCMUTE)",
+            "major": "B.Eng. in Biomedical Engineering",
+            "period": "2017 – 2022",
+            "note": "Built structured analytical thinking and data-driven experimentation habits."
+          }
+        ],
+        "activities": [
+          {
+            "organization": "Scouting (Hướng Đạo)",
+            "period": "2014 – Present",
+            "highlights": [
+              "Leading group activities and helping organize youth events.",
+              "Participating in community service initiatives.",
+              "Cultivating teamwork, leadership, and calm problem-solving."
+            ]
+          },
+          {
+            "organization": "UPP Global",
+            "period": "2022 – 2023",
+            "highlights": [
+              "Educated and inspired young people through learning and sports.",
+              "Supported operations for charity and outdoor community programs."
+            ]
+          }
+        ]
+      },
+      "faqs": {
+        "eyebrow": "Questions & Clarity",
+        "title": "Frequently Asked Questions",
+        "subtitle": "A quick look at how I combine marketing fundamentals, audience psychology, and AI to help brands grow sustainably.",
+        "items": [
+          {
+            "id": "faq-ai",
+            "question": "How do you use AI in your marketing workflow?",
+            "answer": "I use tools like ChatGPT and Gemini to speed up audience research, brainstorm fresh creative hooks, structure content pillars, and draft A/B test variations for paid ads—while always reviewing every message with human empathy, brand voice, and real conversion data."
+          },
+          {
+            "id": "faq-platforms",
+            "question": "Which advertising and social platforms do you specialize in?",
+            "answer": "My core hands-on experience covers Facebook, Instagram, TikTok, and Shopee—spanning both organic content (calendars, short-form videos, seeding, community posts) and paid ads setup, optimization, and performance reporting."
+          },
+          {
+            "id": "faq-results",
+            "question": "What kind of business outcomes have you delivered?",
+            "answer": "At Baresoul, I helped grow ad-attributed revenue by +61% in Q4/2025 and +181% in Q1/2026 vs Q1/2025, lifted new product launch revenue by +121%, and increased inquiries and closed orders by +164%. On my pet channel (3 anh em siêu meo), I generated 30M+ VND in affiliate revenue within 1.5 months."
+          },
+          {
+            "id": "faq-background",
+            "question": "How do Engineering and Psychology help in Digital Marketing?",
+            "answer": "Biomedical Engineering trained me to think systematically, read metrics objectively, and iterate through experiments. Studying Psychology sharpens my ability to understand what customers truly feel, need, and trust before they click buy."
+          },
+          {
+            "id": "faq-collab",
+            "question": "What types of opportunities or collaborations are you open to?",
+            "answer": "I welcome full-time Digital Marketing / Performance / Content Lead roles, brand growth consultations, affiliate partnerships, and retail campaign collaborations—working smoothly in both Vietnamese and English."
+          }
+        ]
+      },
+      "contact": {
+        "eyebrow": "Let's Grow Together",
+        "title": "Ready to build your next growth chapter?",
+        "subtitle": "Whether you are scaling paid campaigns, refreshing your content system with AI, or hiring a versatile marketing lead, I would love to hear from you.",
+        "emailLabel": "Email",
+        "phoneLabel": "Phone",
+        "locationLabel": "Based in",
+        "copyEmail": "Copy email",
+        "copiedEmail": "Copied!",
+        "socialTitle": "Find me across platforms",
+        "footerNote": "Crafted with elegance, strategy & AI curiosity.",
+        "editHint": "Update content anytime in src/data/portfolio.json"
+      }
+    },
+    "vi": {
+      "meta": {
+        "siteTitle": "Hoàng Thị Ngọc Lan — Portfolio Digital Marketing & Tăng trưởng cùng AI",
+        "siteDescription": "Digital Marketer, chuyên viên quảng cáo trả phí và sáng tạo nội dung mạng xã hội—kết hợp thấu hiểu tâm lý khách hàng và quy trình AI hiện đại.",
+        "brandMark": "Ngọc Lan",
+        "brandSub": "Digital Marketing × AI"
+      },
+      "nav": {
+        "about": "Tổng quan",
+        "experience": "Kinh nghiệm",
+        "toolkit": "AI & Kỹ năng",
+        "faqs": "Hỏi đáp",
+        "contact": "Kết nối",
+        "cta": "Liên hệ ngay"
+      },
+      "hero": {
+        "eyebrow": "Digital Marketing · Tăng trưởng cùng AI",
+        "greeting": "Portfolio 2026",
+        "name": "Hoàng Thị Ngọc Lan",
+        "role": "Digital Marketer, Chuyên viên Paid Ads & Sáng tạo nội dung",
+        "subtitle": "Đam mê đưa sản phẩm tiếp cận khách hàng bằng việc thấu hiểu, đáp ứng và tạo ra nhu cầu thực sự. Với hơn 2 năm làm chiến lược marketing, 1 năm quản lý đội nhóm và 1 năm trợ lý bán hàng, mình kết hợp tư duy dữ liệu cùng công cụ AI (ChatGPT & Gemini) để tối ưu hiệu quả trên Facebook, Instagram, TikTok và Shopee.",
+        "primaryCta": "Xem kinh nghiệm",
+        "secondaryCta": "Kết nối với mình",
+        "availability": "Sẵn sàng cho cơ hội Marketing & Growth mới",
+        "portraitAlt": "Chân dung Hoàng Thị Ngọc Lan",
+        "portraitCaption": "Chiến lược từ sự thấu hiểu",
+        "portraitSubcaption": "Kỹ thuật Y sinh → Tâm lý học & Marketing ứng dụng AI",
+        "metrics": [
+          {
+            "value": "+181%",
+            "label": "Doanh thu quảng cáo",
+            "detail": "Quý 1/2026 so với Quý 1/2025 tại Baresoul"
+          },
+          {
+            "value": "30tr+",
+            "label": "Doanh thu Affiliate",
+            "detail": "Cán mốc chỉ sau 1,5 tháng xây kênh mới"
+          },
+          {
+            "value": "+164%",
+            "label": "Khách tư vấn & chốt đơn",
+            "detail": "Facebook & Instagram kết hợp Paid Ads"
+          },
+          {
+            "value": "+121%",
+            "label": "Doanh thu ra mắt SP mới",
+            "detail": "Chiến dịch đầu năm 2024 tại Baresoul"
+          }
+        ]
+      },
+      "experience": {
+        "eyebrow": "Hành trình nghề nghiệp",
+        "title": "Dòng thời gian kinh nghiệm",
+        "subtitle": "Mỗi vai trò là một mảnh ghép giúp mình hoàn thiện tư duy tăng trưởng toàn phễu—từ sáng tạo nội dung, affiliate marketing đến tối ưu quảng cáo và quản trị đội nhóm.",
+        "filters": {
+          "all": "Tất cả",
+          "paid-strategy": "Paid Ads & Chiến lược",
+          "content-affiliate": "Nội dung & Affiliate"
+        },
+        "responsibilitiesLabel": "Công việc đảm nhiệm",
+        "achievementsLabel": "Thành tựu nổi bật",
+        "items": [
+          {
+            "id": "baresoul-digital-ad-2025",
+            "company": "Baresoul",
+            "role": "Digital Ad & Social Media Content Creator",
+            "period": "2025 – Hiện tại",
+            "category": "paid-strategy",
+            "badge": "Hiện tại",
+            "summary": "Thiết lập chiến dịch quảng cáo đa nền tảng, lên kế hoạch nội dung định kỳ và báo cáo tối ưu hiệu quả ngân sách chuyển đổi.",
+            "responsibilities": [
+              "Thiết lập các chiến dịch quảng cáo và lên kế hoạch nội dung định kỳ tuần/tháng (Facebook, Instagram, TikTok, Shopee).",
+              "Lập báo cáo định kỳ (tuần/tháng/chiến dịch) về hiệu quả chi tiêu ngân sách và đề xuất hướng tiếp cận mới cho các chiến dịch tiếp theo."
+            ],
+            "achievements": [
+              "Doanh thu từ quảng cáo tăng trưởng vượt bậc so với quý 1/2025, lần lượt đạt 61% ở quý 4/2025 và 181% ở quý 1/2026 nhờ mở rộng ngân sách và tối ưu hiệu quả chuyển đổi."
+            ],
+            "platforms": ["Facebook", "Instagram", "TikTok", "Shopee"]
+          },
+          {
+            "id": "3-anh-em-sieu-meo",
+            "company": "3 anh em siêu meo",
+            "role": "Content Creator & Phát triển Affiliate",
+            "period": "08/2025 – Hiện tại",
+            "category": "content-affiliate",
+            "badge": "Kênh cá nhân",
+            "summary": "Xây dựng kênh video ngắn chủ đề thú cưng từ con số 0 và phát triển doanh thu bền vững qua mô hình Affiliate Marketing.",
+            "responsibilities": [
+              "Xây dựng và phát triển kênh (TikTok/Reels) chủ đề thú cưng từ con số 0, định hình phong cách nội dung tiếp cận tệp khách hàng nuôi thú cưng.",
+              "Triển khai mô hình Affiliate Marketing, lựa chọn và gắn link các sản phẩm phụ kiện, thức ăn, đồ dùng cho mèo có chuyển đổi cao.",
+              "Sản xuất nội dung video ngắn định kỳ, lồng ghép khéo léo trải nghiệm sản phẩm thực tế và bắt kịp xu hướng thị hiếu người xem."
+            ],
+            "achievements": [
+              "Cán mốc >30 triệu đồng doanh thu Affiliate chỉ sau 1,5 tháng vận hành kênh nhờ tối ưu chiến lược nội dung và tỷ lệ chuyển đổi."
+            ],
+            "platforms": ["TikTok", "Reels", "Affiliate"]
+          },
+          {
+            "id": "butoomac",
+            "company": "Butoomac",
+            "role": "Content Creator",
+            "period": "08/2024 – 11/2024",
+            "category": "content-affiliate",
+            "summary": "Sản xuất nội dung bài viết, hình ảnh và dựng clip bắt trend cho Fanpage nhà hàng đồ ăn Hàn Quốc Butoomac.",
+            "responsibilities": [
+              "Sáng tạo nội dung bài viết và thiết kế hình ảnh định kỳ cho Fanpage nhà hàng đồ ăn Hàn Butoomac.",
+              "Biên tập và dựng clip từ nguồn tư liệu/video có sẵn để đăng tải trên Fanpage, tối ưu hình ảnh món ăn Hàn Quốc.",
+              "Cập nhật nội dung theo xu hướng (trending) nhằm thu hút tệp khách hàng tiềm năng và gia tăng tương tác cho trang."
+            ],
+            "achievements": [
+              "Nâng cao tính nhất quán hình ảnh và gia tăng sự tương tác của khách hàng tiềm năng trên Fanpage."
+            ],
+            "platforms": ["Facebook", "Dựng video", "Canva"]
+          },
+          {
+            "id": "baresoul-lead-2023",
+            "company": "Baresoul",
+            "role": "Marketing Lead",
+            "period": "10/2023 – 12/2024",
+            "category": "paid-strategy",
+            "summary": "Điều phối chiến lược tăng trưởng, phát triển sản phẩm mới, quản trị đội nhóm marketing và đào tạo chuỗi bán lẻ.",
+            "responsibilities": [
+              "Thiết lập các chiến dịch quảng cáo và lên kế hoạch nội dung định kỳ tuần/tháng.",
+              "Seeding kéo traffic và tăng độ nhận diện nhãn hàng trên nhiều nền tảng như Facebook, Instagram, TikTok, Shopee.",
+              "Nghiên cứu và phát triển sản phẩm mới theo quý/tháng.",
+              "Quản trị đội nhóm marketing, đào tạo nhân viên công ty và chuỗi bán lẻ về sản phẩm."
+            ],
+            "achievements": [
+              "Chiến dịch sản phẩm mới đầu năm 2024: Doanh thu tăng trưởng 121%.",
+              "Tăng 147% chỉ số tương tác trên Shopee và 163% trên Fanpage."
+            ],
+            "platforms": ["Quản lý nhóm", "Ra mắt sản phẩm", "Đa kênh"]
+          },
+          {
+            "id": "baresoul-exec-2022",
+            "company": "Baresoul",
+            "role": "Marketing Executive",
+            "period": "06/2022 – 09/2023",
+            "category": "paid-strategy",
+            "summary": "Triển khai đồng bộ nội dung cộng đồng, đối tác chuỗi bán lẻ, booking KOL/KOC và quảng cáo đa sàn thương mại điện tử.",
+            "responsibilities": [
+              "Viết nội dung trong các group Facebook định kỳ.",
+              "Quản lý fanpage, tư vấn và chăm sóc khách hàng.",
+              "Viết nội dung thương mại trên fanpage các chuỗi bán lẻ hàng tháng (Hasaki, Watsons, Guardian).",
+              "Seeding kéo lưu lượng truy cập và tăng độ nhận diện nhãn hàng trên Facebook, Instagram, TikTok, Shopee.",
+              "Book KOLs/KOCs cho các chiến dịch marketing sản phẩm.",
+              "Thiết lập và thực thi các chiến dịch quảng cáo trên Facebook, Instagram, TikTok, Shopee."
+            ],
+            "achievements": [
+              "Tăng 164% lượng khách tư vấn và chốt đơn trên Facebook và Instagram bằng việc sử dụng kịch bản chốt đơn và quảng cáo có trả phí."
+            ],
+            "platforms": ["Hasaki", "Watsons", "Guardian", "KOL/KOC"]
+          },
+          {
+            "id": "namaste-store",
+            "company": "Namaste Store",
+            "role": "Content Creator",
+            "period": "09/2017 – 08/2018",
+            "category": "content-affiliate",
+            "summary": "Kết nối trực tiếp với khách hàng, hỗ trợ chiến dịch marketing và phát triển nội dung thu hút tăng trưởng tự nhiên.",
+            "responsibilities": [
+              "Chăm sóc, tư vấn khách hàng.",
+              "Hỗ trợ xây dựng chiến dịch marketing và hậu mãi.",
+              "Viết nội dung tiếp cận khách hàng."
+            ],
+            "achievements": [
+              "Phát triển mạng xã hội: Lượng người theo dõi tự nhiên tăng 150% trong 1 tháng."
+            ],
+            "platforms": ["Organic Social", "CSKH"]
+          },
+          {
+            "id": "petshop",
+            "company": "Petshop",
+            "role": "Nhân viên bán hàng",
+            "period": "09/2017 – 10/2018",
+            "category": "content-affiliate",
+            "summary": "Rèn luyện kỹ năng tư vấn trực tiếp, thấu hiểu tâm lý người mua và quản lý giao dịch tỉ mỉ, chính xác.",
+            "responsibilities": [
+              "Tư vấn bán hàng, chăm sóc khách hàng tại cửa hàng.",
+              "Xử lý các giao dịch bán hàng tỉ mỉ, linh hoạt, chi tiết đồng thời kiểm soát và duy trì chính sách hoàn trả."
+            ],
+            "achievements": [
+              "Xây dựng nền tảng tư duy lấy khách hàng làm trung tâm, hỗ trợ viết nội dung và tối ưu phễu chuyển đổi online."
+            ],
+            "platforms": ["Bán lẻ", "Thấu hiểu KH"]
+          }
+        ]
+      },
+      "toolkit": {
+        "eyebrow": "Năng lực & Nền tảng",
+        "title": "Quy trình AI & Nền tảng học thuật",
+        "subtitle": "Sự giao thoa giữa tư duy kỹ thuật phân tích, góc nhìn tâm lý học và công cụ AI hiện đại giúp xây dựng những chiến dịch vừa hiệu quả vừa chạm đến cảm xúc.",
+        "toolsLabel": "Kỹ năng & Công cụ",
+        "educationLabel": "Học vấn & Chứng chỉ",
+        "activitiesLabel": "Hoạt động xã hội",
+        "toolGroups": [
+          {
+            "id": "ai-content",
+            "title": "Nội dung & Chiến lược AI",
+            "highlight": true,
+            "description": "Tăng tốc nghiên cứu insight, gợi ý ý tưởng, xây dựng Content Pillar và thử nghiệm thông điệp quảng cáo bằng AI.",
+            "tools": ["ChatGPT", "Gemini", "Content Pillar", "Viết quảng cáo"]
+          },
+          {
+            "id": "paid-ads",
+            "title": "Quảng cáo trả phí",
+            "description": "Thiết lập chiến dịch, tối ưu mẫu quảng cáo, mở rộng ngân sách và báo cáo hiệu quả chuyển đổi định kỳ.",
+            "tools": ["Facebook Ads", "Instagram Ads", "TikTok Ads", "Shopee Ads"]
+          },
+          {
+            "id": "design-editing",
+            "title": "Thiết kế & Biên tập video",
+            "description": "Chuyển hóa xu hướng và tư liệu thành hình ảnh, video ngắn thu hút và giữ chân người xem tốt hơn.",
+            "tools": ["Canva", "CapCut", "Reels / TikTok", "Content Brief"]
+          },
+          {
+            "id": "project-mgmt",
+            "title": "Quản lý & Vận hành",
+            "description": "Tổ chức lịch nội dung, theo dõi KOL/KOC, báo cáo số liệu và phối hợp nhóm mạch lạc.",
+            "tools": ["Notion", "Google Sheets", "Google Docs", "Google Drive"]
+          }
+        ],
+        "education": [
+          {
+            "school": "Đại học Khoa Học Xã Hội Và Nhân Văn TP.HCM (USSH)",
+            "major": "Ngành Tâm lý học",
+            "period": "2025 – Hiện tại",
+            "note": "Đào sâu về hành vi người tiêu dùng, động lực mua hàng và giao tiếp thuyết phục."
+          },
+          {
+            "school": "Đại học Sư phạm Kỹ thuật TP.HCM (HCMUTE)",
+            "major": "Ngành Kỹ thuật Y sinh",
+            "period": "2017 – 2022",
+            "note": "Hình thành tư duy hệ thống, phân tích dữ liệu logic và thói quen tối ưu theo thử nghiệm."
+          }
+        ],
+        "activities": [
+          {
+            "organization": "Hướng Đạo",
+            "period": "2014 – Hiện tại",
+            "highlights": [
+              "Dẫn dắt các hoạt động nhóm và hỗ trợ tổ chức sự kiện dành cho đoàn sinh.",
+              "Tham gia các dự án phục vụ cộng đồng.",
+              "Phát triển kỹ năng làm việc nhóm, lãnh đạo và giải quyết vấn đề."
+            ]
+          },
+          {
+            "organization": "UPP Global",
+            "period": "2022 – 2023",
+            "highlights": [
+              "Giáo dục và truyền cảm hứng cho thanh thiếu niên thông qua giáo dục và thể thao.",
+              "Hỗ trợ điều hành các hoạt động từ thiện và ngoài trời."
+            ]
+          }
+        ]
+      },
+      "faqs": {
+        "eyebrow": "Giải đáp nhanh",
+        "title": "Câu hỏi thường gặp",
+        "subtitle": "Một vài thông tin nhanh về cách mình kết hợp nền tảng marketing, tâm lý học và công cụ AI để đồng hành cùng thương hiệu.",
+        "items": [
+          {
+            "id": "faq-ai",
+            "question": "Bạn ứng dụng AI vào quy trình marketing như thế nào?",
+            "answer": "Mình sử dụng ChatGPT và Gemini để tăng tốc nghiên cứu khách hàng, lên ý tưởng hook, cấu trúc Content Pillar và phác thảo nhiều phiên bản thông điệp thử nghiệm cho quảng cáo. Mọi nội dung cuối cùng đều được biên tập lại bằng góc nhìn con người, giọng điệu thương hiệu và số liệu chuyển đổi thực tế."
+          },
+          {
+            "id": "faq-platforms",
+            "question": "Bạn có thế mạnh trên những nền tảng nào?",
+            "answer": "Thế mạnh thực chiến của mình tập trung vào Facebook, Instagram, TikTok và Shopee—bao gồm cả nội dung tự nhiên (lập lịch nội dung, video ngắn, seeding, cộng đồng) lẫn thiết lập, tối ưu và báo cáo quảng cáo trả phí."
+          },
+          {
+            "id": "faq-results",
+            "question": "Những kết quả nổi bật nhất bạn đã đạt được là gì?",
+            "answer": "Tại Baresoul, mình góp phần đưa doanh thu quảng cáo tăng 61% (quý 4/2025) và 181% (quý 1/2026) so với quý 1/2025; doanh thu ra mắt sản phẩm mới tăng 121%; lượng khách tư vấn và chốt đơn tăng 164%. Với kênh 3 anh em siêu meo, doanh thu Affiliate vượt 30 triệu đồng chỉ sau 1,5 tháng."
+          },
+          {
+            "id": "faq-background",
+            "question": "Nền tảng Kỹ thuật và Tâm lý học hỗ trợ gì cho công việc Marketing?",
+            "answer": "Kỹ thuật Y sinh rèn luyện tư duy logic, làm việc chuẩn xác với số liệu và báo cáo. Trong khi đó, Tâm lý học giúp mình hiểu sâu hơn cảm xúc, nhu cầu ẩn sâu và lý do thực sự khiến khách hàng tin tưởng chọn mua."
+          },
+          {
+            "id": "faq-collab",
+            "question": "Bạn đang sẵn sàng cho những hình thức hợp tác nào?",
+            "answer": "Mình luôn mở lòng với các vị trí toàn thời gian (Digital Marketing, Performance Ads, Marketing Lead), dự án phát triển nội dung & tăng trưởng thương hiệu, hợp tác Affiliate và chiến dịch bán lẻ—giao tiếp linh hoạt bằng cả tiếng Việt lẫn tiếng Anh."
+          }
+        ]
+      },
+      "contact": {
+        "eyebrow": "Cùng nhau tăng trưởng",
+        "title": "Sẵn sàng cho bước tiến tiếp theo cùng thương hiệu của bạn?",
+        "subtitle": "Dù bạn đang muốn mở rộng chiến dịch quảng cáo, làm mới quy trình nội dung bằng AI hay tìm kiếm một cộng sự marketing đa nhiệm, rất vui được trò chuyện cùng bạn.",
+        "emailLabel": "Email",
+        "phoneLabel": "Điện thoại",
+        "locationLabel": "Khu vực",
+        "copyEmail": "Sao chép email",
+        "copiedEmail": "Đã sao chép!",
+        "socialTitle": "Kết nối qua mạng xã hội",
+        "footerNote": "Thiết kế tinh tế, định hướng chiến lược & đồng hành cùng AI.",
+        "editHint": "Dễ dàng chỉnh sửa toàn bộ nội dung tại src/data/portfolio.json"
+      }
+    }
+  }
+}
